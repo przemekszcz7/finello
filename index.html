@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>FINELLO – oferty, poradniki i zestawienia</title>
+<meta name="claude:search" content="FINELLO to polski portal w stylu bloga i katalogu ofert: poradniki konsumenckie o kontach, ofertach bankowych i programach partnerskich oraz widget z ofertami partnera. Zawiera regulamin, politykę prywatności, politykę cookies i baner zgód. Jasny, kolorowy design w granacie, turkusie i pomarańczu; dostęp chroniony hasłem.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f7fafd;--card:#fff;--ink:#12285a;--mut:#51648a;--blue:#2f8bff;--teal:#13b5b1;--org:#ff8a3d;--grn:#7ccf8e;--line:#e1e9f5;--sh:0 6px 24px rgba(18,40,90,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1830;--card:#14234a;--ink:#eaf1ff;--mut:#a9b8d8;--line:#25376a;--sh:0 6px 24px rgba(0,0,0,.35)}}
+:root[data-theme="dark"]{--bg:#0d1830;--card:#14234a;--ink:#eaf1ff;--mut:#a9b8d8;--line:#25376a;--sh:0 6px 24px rgba(0,0,0,.35)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Plus Jakarta Sans",system-ui,Segoe UI,sans-serif}
+a{color:var(--blue)}h1,h2,h3{line-height:1.2;margin:0 0 .5em;font-weight:800}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:.5px;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{background:var(--line)}
+#bg{display:none;background:none;border:0;color:var(--ink);font-size:28px;cursor:pointer}
+.btn{display:inline-block;background:var(--org);color:#fff;border:0;border-radius:999px;padding:14px 28px;font:800 15px inherit;font-family:inherit;letter-spacing:.5px;cursor:pointer;text-decoration:none;box-shadow:0 8px 20px rgba(255,138,61,.35)}
+.btn.s{background:var(--card);color:var(--ink);box-shadow:none;border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:56px 0}
+.hero h1{font-size:clamp(30px,5vw,52px)}.hero p{color:var(--mut);font-size:18px;max-width:520px}
+.tag{display:inline-block;background:color-mix(in srgb,var(--teal) 15%,transparent);color:var(--teal);padding:4px 14px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:14px}
+section{padding:44px 0}.sub{color:var(--mut);margin-top:-.2em}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:24px;border:1px solid var(--line)}
+a.cat{text-decoration:none;color:var(--ink);transition:transform .2s}a.cat:hover{transform:translateY(-4px)}
+.ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin-bottom:12px}
+.cat p,.art p{color:var(--mut);margin:0;font-size:15px}
+.art{padding:0;overflow:hidden;display:flex;flex-direction:column}.art .im{height:120px;display:grid;place-items:center;font-size:48px}
+.art .bd{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}.art .bd button{margin-top:auto;align-self:flex-start}
+.pill{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--teal)}
+.aff{background:color-mix(in srgb,var(--blue) 10%,var(--card));border-left:5px solid var(--blue);border-radius:14px;padding:14px 18px;font-size:14px;color:var(--ink);margin:18px 0}
+.off{background:var(--card);border-radius:28px;box-shadow:var(--sh);padding:28px;border:1px solid var(--line);min-height:200px}
+.steps .n{font:800 40px inherit;font-family:inherit;color:var(--org)}
+footer{background:#12285a;color:#dbe6ff;padding:44px 0 24px;margin-top:40px}footer a{color:#9fd0ff}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer h4{margin:0 0 8px;color:#fff}footer ul{list-style:none;padding:0;margin:0}
+.doc{max-width:760px;margin:0 auto;padding:40px 20px}.doc h2{margin-top:1.6em;font-size:22px}.doc h3{font-size:17px;margin-top:1.2em}
+.toc{background:var(--card);border-radius:18px;padding:16px 24px;border:1px solid var(--line)}.toc ol{margin:6px 0;padding-left:20px}
+.ph{background:#fff2c9;color:#6a4a00;padding:0 5px;border-radius:5px;font-weight:600}
+.warn{background:#fff2c9;color:#6a4a00;border-radius:12px;padding:12px 16px;font-size:14px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+#ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;max-width:760px;margin:auto;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 40px rgba(18,40,90,.25);border-radius:22px;padding:20px;display:none}
+#ck .r{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}#ck .btn{padding:10px 18px;box-shadow:none}
+.mo{position:fixed;inset:0;background:rgba(10,20,45,.6);z-index:60;display:none;place-items:center;padding:16px}.mo.on{display:grid}
+.mo .card{max-width:520px;width:100%;max-height:90vh;overflow:auto}
+label.o{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
+#gate{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;padding:20px}
+#gate input{font:inherit;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%;margin:12px 0}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr}#bg{display:block}nav ul{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;background:var(--bg);padding:12px 20px;border-bottom:1px solid var(--line)}nav ul.on{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a.cat{transition:none}}
+</style>
+</head>
+<body>
+<div id="gate"><form class="card" id="gf" style="max-width:380px;text-align:center" onsubmit="return false">
+<svg width="52" height="52" viewBox="0 0 48 48" aria-hidden="true"><use href="#lg"/></svg>
+<h2>FINELLO</h2><p class="sub">Strona jest chroniona hasłem. Wpisz hasło dostępu.</p>
+<input id="pw" type="password" placeholder="Hasło" autocomplete="off" aria-label="Hasło"><button class="btn" id="pb" type="button">WEJDŹ</button><p id="pe" style="color:#d33;min-height:1.5em;margin:8px 0 0"></p></form></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8bff"/><stop offset="1" stop-color="#13b5b1"/></linearGradient>
+<symbol id="lg" viewBox="0 0 48 48"><rect width="48" height="48" rx="14" fill="url(#g1)"/><path d="M16 35V13h17v5H22v4h9v5h-9v8z" fill="#fff"/><circle cx="35" cy="33" r="4" fill="#ff8a3d"/></symbol></defs></svg>
+
+<header><div class="w nav"><a class="logo" href="#home"><svg width="38" height="38" aria-hidden="true"><use href="#lg"/></svg>FINELLO</a>
+<nav aria-label="Menu główne"><button id="bg" aria-label="Menu" aria-expanded="false">☰</button><ul id="mn">
+<li><a href="#home">Strona główna</a></li><li><a href="#oferty">Oferty</a></li><li><a href="#poradniki">Poradniki</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav></div></header>
+
+<main>
+<div class="pg on" id="p-home">
+<div class="w"><div class="hero"><div><span class="tag">Odkrywaj możliwości. Porównuj. Wybieraj świadomie.</span>
+<h1>Znajdź ofertę dopasowaną do swoich potrzeb</h1>
+<p>Przeglądaj dostępne propozycje, poznawaj zasady poszczególnych ofert i korzystaj z przygotowanych zestawień. Wszystkie najważniejsze informacje znajdziesz w jednym miejscu.</p>
+<a class="btn" href="#oferty">PRZEGLĄDAJ OFERTY</a></div>
+<svg viewBox="0 0 420 340" role="img" aria-label="Ilustracja: karta, wykres i wybór ofert online"><rect x="30" y="40" width="360" height="250" rx="28" fill="#dff0ff"/><rect x="60" y="70" width="190" height="120" rx="18" fill="#12285a"/><rect x="80" y="100" width="40" height="28" rx="6" fill="#ff8a3d"/><rect x="80" y="150" width="120" height="10" rx="5" fill="#2f8bff"/><rect x="270" y="70" width="95" height="120" rx="18" fill="#fff"/><rect x="284" y="150" width="14" height="25" rx="4" fill="#13b5b1"/><rect x="306" y="125" width="14" height="50" rx="4" fill="#7ccf8e"/><rect x="328" y="95" width="14" height="80" rx="4" fill="#2f8bff"/><rect x="60" y="210" width="305" height="56" rx="18" fill="#fff"/><circle cx="90" cy="238" r="14" fill="#7ccf8e"/><path d="M83 238l5 5 9-10" stroke="#fff" stroke-width="3" fill="none"/><rect x="116" y="228" width="140" height="8" rx="4" fill="#c9d8ee"/><rect x="116" y="242" width="90" height="8" rx="4" fill="#dfe8f5"/><rect x="285" y="226" width="64" height="28" rx="14" fill="#ff8a3d"/><circle cx="385" cy="50" r="22" fill="#13b5b1"/><circle cx="40" cy="300" r="14" fill="#ff8a3d"/></svg></div></div>
+
+<section><div class="w"><h2>Kategorie ofert</h2><p class="sub">Wybierz obszar, który Cię interesuje.</p>
+<div class="grid" id="cats"></div></div></section>
+
+<section id="oferty"><div class="w"><h2>Sprawdź dostępne oferty</h2><p class="sub">Zobacz aktualne propozycje i zapoznaj się z ich warunkami.</p>
+<div class="aff" role="note"><strong>Informacja o linkach partnerskich.</strong> Niektóre linki znajdujące się na stronie mają charakter afiliacyjny. Oznacza to, że możemy otrzymać wynagrodzenie, jeśli skorzystasz z oferty za pośrednictwem takiego linku. Nie wiąże się to z dodatkową opłatą po Twojej stronie. Szczegółowe warunki produktów i usług znajdziesz na stronach ich dostawców.</div>
+<div class="off" id="wbox"><div id="wph"><p><strong>Widget z ofertami partnera jest ładowany po wyrażeniu zgody.</strong> Pochodzi z zewnętrznej domeny (eBrokerPartner), a Twoja przeglądarka połączy się bezpośrednio z serwerem dostawcy. Szczegóły: <a href="#prywatnosc">Polityka prywatności</a>.</p><button class="btn" id="wallow" type="button">ZEZWÓL I POKAŻ OFERTY</button></div><div id="wmount"></div><p id="wfail" hidden>Oferty są chwilowo niedostępne. Spróbuj ponownie za jakiś czas.</p></div></div></section>
+
+<section id="poradniki"><div class="w"><h2>Wiedza, która pomaga wybierać</h2><p class="sub">Poradniki o wyborze i porównywaniu ofert.</p><div class="grid" id="arts"></div></div></section>
+
+<section><div class="w"><h2>Jak korzystać z portalu?</h2><div class="grid steps">
+<div class="card"><div class="n">01</div><h3>Przeglądaj</h3><p>Poznaj dostępne kategorie i propozycje.</p></div>
+<div class="card"><div class="n">02</div><h3>Porównuj</h3><p>Zapoznaj się z warunkami, szczegółami i regulaminami poszczególnych ofert.</p></div>
+<div class="card"><div class="n">03</div><h3>Wybieraj świadomie</h3><p>Jeśli oferta Cię zainteresuje, przejdź do oficjalnej strony partnera i samodzielnie podejmij decyzję.</p></div></div></div></section>
+
+<section id="o-nas"><div class="w"><div class="card"><h2>O nas</h2><p>FINELLO to serwis informacyjny: publikujemy poradniki i zestawienia oraz prezentujemy oferty zewnętrznych partnerów. Nie jesteśmy bankiem ani dostawcą produktów, a treści nie stanowią porady finansowej ani prawnej.</p></div></div></section>
+<section id="kontakt"><div class="w"><div class="card"><h2>Kontakt</h2><p>E-mail: <span class="ph">[DO UZUPEŁNIENIA PRZEZ ADMINISTRATORA]</span></p></div></div></section>
+</div>
+
+<div class="pg" id="p-regulamin"><article class="doc" id="d-regulamin"></article></div>
+<div class="pg" id="p-prywatnosc"><article class="doc" id="d-prywatnosc"></article></div>
+<div class="pg" id="p-cookies"><article class="doc" id="d-cookies"></article></div>
+</main>
+
+<footer><div class="w"><div class="grid"><div><div class="logo" style="color:#fff"><svg width="34" height="34" aria-hidden="true"><use href="#lg"/></svg>FINELLO</div><p>Portal z poradnikami i ofertami partnerów. Odkrywaj możliwości. Porównuj. Wybieraj świadomie.</p></div>
+<div><h4>Nawigacja</h4><ul><li><a href="#home">Strona główna</a></li><li><a href="#oferty">Oferty</a></li><li><a href="#poradniki">Poradniki</a></li><li><a href="#o-nas">O nas</a></li></ul></div>
+<div><h4>Dokumenty</h4><ul><li><a href="#regulamin">Regulamin</a></li><li><a href="#prywatnosc">Polityka prywatności</a></li><li><a href="#cookies">Polityka cookies</a></li><li><a href="#" id="fck">Ustawienia cookies</a></li></ul></div>
+<div><h4>Kontakt i właściciel</h4><p><span class="ph">[DO UZUPEŁNIENIA PRZEZ ADMINISTRATORA]</span><br>Dane właściciela, adres i e-mail.</p></div></div>
+<p style="font-size:13px;margin-top:20px"><strong>Linki afiliacyjne:</strong> Niektóre linki znajdujące się na stronie mają charakter afiliacyjny. Oznacza to, że możemy otrzymać wynagrodzenie, jeśli skorzystasz z oferty za pośrednictwem takiego linku. Nie wiąże się to z dodatkową opłatą po Twojej stronie. Szczegółowe warunki produktów i usług znajdziesz na stronach ich dostawców.</p></div></footer>
+
+<div id="ck" role="dialog" aria-label="Zgoda na cookies"><strong>Szanujemy Twoją prywatność</strong><p style="margin:6px 0 0;font-size:14px">Używamy technologii niezbędnych do działania serwisu. Opcjonalne (zewnętrzny widget ofert) uruchomimy tylko za Twoją zgodą. Szczegóły w <a href="#cookies">Polityce cookies</a>.</p>
+<div class="r"><button class="btn" id="ca" type="button">Akceptuję wszystkie</button><button class="btn s" id="cr" type="button">Odrzucam opcjonalne</button><button class="btn s" id="cs" type="button">Ustawienia</button></div></div>
+<div class="mo" id="cm"><div class="card" role="dialog" aria-label="Ustawienia cookies"><h3>Ustawienia cookies</h3>
+<label class="o"><input type="checkbox" checked disabled><span><strong>Niezbędne</strong><br>Zapamiętanie Twojego wyboru zgód i dostępu do strony. Zawsze aktywne.</span></label>
+<label class="o"><input type="checkbox" id="cw"><span><strong>Widget partnera (eBrokerPartner)</strong><br>Zewnętrzny skrypt z ofertami; może korzystać z własnych cookies i technologii dostawcy. <span class="ph">[WYMAGA WERYFIKACJI TECHNICZNEJ]</span></span></label>
+<div class="r" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="cv" type="button" style="padding:10px 18px">Zapisz wybór</button><button class="btn s" id="cx" type="button" style="padding:10px 18px;box-shadow:none">Zamknij</button></div></div></div>
+<div class="mo" id="am"><div class="card"><h3 id="at"></h3><p id="ab"></p><button class="btn s" id="ax" type="button" style="box-shadow:none">Zamknij</button></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var H="8772f5e9d97c147f814d6d34c4510d185fedf56c79153e5ee2de381d284787ed";
+function sg(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+/* Hasło */
+function unlock(){$("gate").style.display="none";ss("fn_ok","1");banner()}
+async function chk(){var v=$("pw").value,h="";try{var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v));h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,"0")}).join("")}catch(e){}
+if(h===H)unlock();else{$("pe").textContent="Nieprawidłowe hasło.";$("pw").value=""}}
+$("pb").onclick=chk;$("pw").onkeydown=function(e){if(e.key==="Enter")chk()};
+if(ss("fn_ok")==="1")$("gate").style.display="none";
+/* Dane – łatwe dodawanie kategorii i artykułów */
+var CATS=[["💳","Konta osobiste","Porównaj rodzaje kont i ich zasady.","#2f8bff"]];
+var ARTS=[["Konta","🧾","#dff0ff","Na co zwrócić uwagę przy wyborze konta osobistego?","Jakie elementy oferty warto sprawdzić w tabeli opłat i regulaminie."],
+["Oferty bankowe","⚖️","#dcf7f5","Jak porównywać oferty bankowe?","Zasady uczciwego porównywania: te same kryteria, aktualne dokumenty dostawcy."],
+["Promocje","🎁","#ffe9d9","Czym różnią się promocje bankowe?","Warunki, terminy i ograniczenia, które określa organizator promocji."],
+["Regulaminy","📖","#e4f6e8","Jak czytać regulaminy ofert?","Na jakie zapisy zwrócić uwagę i gdzie szukać oficjalnych dokumentów."],
+["Partnerstwo","🤝","#dff0ff","Czym są programy partnerskie?","Ogólne wyjaśnienie, na czym polega współpraca partnerska."],
+["Afiliacja","🔗","#dcf7f5","Jak działają linki afiliacyjne?","Czym jest link afiliacyjny i dlaczego informujemy o nim wprost."]];
+$("cats").innerHTML=CATS.map(function(c){return '<a class="card cat" href="#oferty"><div class="ic" style="background:'+c[3]+'22">'+c[0]+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p></a>'}).join("");
+$("arts").innerHTML=ARTS.map(function(a,i){return '<div class="card art"><div class="im" style="background:'+a[2]+'">'+a[1]+'</div><div class="bd"><span class="pill">'+a[0]+'</span><h3>'+a[3]+'</h3><p>'+a[4]+'</p><button class="btn s" style="box-shadow:none;padding:10px 20px" data-a="'+i+'" type="button">Czytaj więcej</button></div></div>'}).join("");
+$("arts").onclick=function(e){var i=e.target.getAttribute("data-a");if(i===null)return;var a=ARTS[i];$("at").textContent=a[3];$("ab").textContent=a[4]+" Pełna treść artykułu jest w przygotowaniu i zostanie opublikowana po weryfikacji z oficjalnymi dokumentami dostawców.";$("am").classList.add("on")};
+$("ax").onclick=function(){$("am").classList.remove("on")};
+/* Dokumenty prawne */
+var P='<span class="ph">[DO UZUPEŁNIENIA PRZEZ ADMINISTRATORA]</span>',V='<span class="ph">[WYMAGA WERYFIKACJI TECHNICZNEJ]</span>';
+var D={
+regulamin:{t:"Regulamin serwisu FINELLO",s:[
+["§1. Postanowienia ogólne","<p>1. Serwis FINELLO prezentuje artykuły, poradniki, zestawienia oraz oferty zewnętrznych partnerów.</p><p>2. Właściciel serwisu: "+P+" (imię i nazwisko lub nazwa, adres, NIP, e-mail).</p>"],
+["§2. Zasady korzystania z serwisu","<p>1. Dostęp do serwisu jest bezpłatny i wymaga przeglądarki internetowej z obsługą JavaScript i połączenia z internetem.</p><p>2. Treści można wykorzystywać zgodnie z prawem i regulaminem.</p><p>3. Zabronione są działania naruszające prawo lub bezpieczeństwo serwisu, w tym próby nieuprawnionego dostępu i zakłócania jego działania.</p>"],
+["§3. Charakter publikowanych treści","<p>1. Artykuły i poradniki mają charakter informacyjny i nie stanowią indywidualnej porady finansowej ani prawnej.</p><p>2. Informacje o ofertach mogą pochodzić od partnerów. Warunki produktów i usług określają ich dostawcy.</p><p>3. Przed skorzystaniem z oferty zapoznaj się z aktualnymi regulaminami i dokumentacją dostawcy.</p>"],
+["§4. Linki partnerskie i afiliacyjne","<p>1. Niektóre odnośniki mogą być linkami afiliacyjnymi.</p><p>2. Właściciel serwisu może otrzymać wynagrodzenie za działania użytkownika wykonane za pośrednictwem takiego linku.</p><p>3. Wynagrodzenie afiliacyjne nie oznacza automatycznie dodatkowej opłaty dla użytkownika.</p><p>4. Nie każda oferta musi być sponsorowana. Charakter komercyjny publikacji jest odpowiednio oznaczany.</p>"],
+["§5. Oferty zewnętrznych partnerów","<p>1. FINELLO nie jest bankiem ani dostawcą prezentowanych produktów.</p><p>2. Umowy dotyczące produktów użytkownik zawiera bezpośrednio z dostawcami.</p><p>3. FINELLO nie podejmuje decyzji za użytkownika i nie gwarantuje przyznania produktu, premii ani określonych korzyści.</p><p>4. Za aktualne warunki oferty odpowiada jej dostawca.</p>"],
+["§6. Prawa autorskie","<p>1. Treści, grafiki, logo i znaki FINELLO są chronione prawem. Znaki i materiały partnerów należą do ich właścicieli.</p><p>2. Kopiowanie i rozpowszechnianie treści wymaga zgody właściciela, poza dozwolonym użytkiem wynikającym z przepisów.</p>"],
+["§7. Reklamacje i kontakt","<p>Problemy z działaniem serwisu zgłoś na adres e-mail: "+P+". Podaj opis problemu i dane kontaktowe do odpowiedzi. Termin i sposób rozpatrzenia: "+P+".</p>"],
+["§8. Zmiany regulaminu","<p>Regulamin może być zmieniany. Aktualna wersja i data są publikowane w serwisie; o istotnych zmianach informujemy w serwisie. Zmiany nie naruszają praw nabytych użytkowników.</p>"],
+["§9. Postanowienia końcowe","<p>Do regulaminu stosuje się prawo polskie oraz prawo UE, bez ograniczania praw użytkowników wynikających z przepisów bezwzględnie obowiązujących.</p>"]]},
+prywatnosc:{t:"Polityka prywatności FINELLO",s:[
+["1. Administrator danych","<ul><li>Nazwa / imię i nazwisko: "+P+"</li><li>Adres: "+P+"</li><li>NIP (jeśli dotyczy): "+P+"</li><li>E-mail: "+P+"</li><li>Kontakt w sprawach prywatności: "+P+"</li></ul>"],
+["2. Zakres przetwarzanych danych","<p>W zależności od faktycznej konfiguracji mogą to być: dane techniczne z logów serwera, adres IP lub jego zakres, dane z wiadomości e-mail, dane o preferencjach cookies oraz informacje przetwarzane przez zewnętrzne widgety. "+V+" Serwis nie zawiera formularzy zbierających dane osobowe.</p>"],
+["3. Cele i podstawy prawne","<p>Podstawy prawne należy przypisać po sprawdzeniu konkretnych procesów.</p><div class='tw'><table><tr><th>Cel</th><th>Dane</th><th>Podstawa prawna</th><th>Okres</th></tr><tr><td>Działanie i bezpieczeństwo serwisu</td><td>Logi serwera "+V+"</td><td>"+P+"</td><td>"+P+"</td></tr><tr><td>Obsługa korespondencji</td><td>Dane z e-maili</td><td>"+P+"</td><td>"+P+"</td></tr><tr><td>Zapamiętanie zgód cookies</td><td>Preferencje</td><td>"+P+"</td><td>"+P+"</td></tr><tr><td>Widget partnera (po zgodzie)</td><td>Dane techniczne przeglądarki "+V+"</td><td>"+P+"</td><td>"+P+"</td></tr></table></div>"],
+["4. Odbiorcy danych","<p>Jeśli faktycznie występują: dostawca hostingu, domeny i poczty, dostawcy narzędzi analitycznych, dostawcy widgetów i skryptów zewnętrznych, podmioty świadczące obsługę techniczną i prawną. Lista: "+P+"</p>"],
+["5. Widget eBrokerPartner","<p>Widget pochodzi z zewnętrznej domeny i po Twojej zgodzie może powodować bezpośrednie połączenie przeglądarki z infrastrukturą dostawcy. Zakres zbieranych danych, stosowane cookies, okresy retencji i podstawy prawne po stronie dostawcy wymagają weryfikacji w dokumentacji eBrokerPartner. "+V+"</p>"],
+["6. Prawa użytkownika","<p>Masz prawo do: dostępu do danych, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych (jeśli ma zastosowanie), sprzeciwu, cofnięcia zgody (bez wpływu na zgodność z prawem wcześniejszego przetwarzania) oraz wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.</p>"],
+["7. Okres przechowywania","<p>Dane przechowujemy tak długo, jak wymaga tego cel przetwarzania, obowiązek prawny lub okres dochodzenia roszczeń; po tym czasie są usuwane lub anonimizowane. Konkretne okresy: "+P+"</p>"],
+["8. Przekazywanie danych poza EOG","<p>Dotyczy wyłącznie sytuacji, gdy używane narzędzia faktycznie przekazują dane poza EOG. "+V+"</p>"],
+["9. Bezpieczeństwo","<p>Stosujemy środki ochrony adekwatne do ryzyka. Wykaz wdrożonych zabezpieczeń: "+P+"</p>"],
+["10. Aktualizacje polityki","<p>Wersja: "+P+" · Data obowiązywania: "+P+"</p>"]]},
+cookies:{t:"Polityka plików cookies FINELLO",s:[
+["1. Czym są cookies","<p>Cookies to małe pliki zapisywane w urządzeniu. Podobne technologie to m.in. localStorage i piksele. Mogą służyć działaniu strony, zapamiętywaniu ustawień lub funkcjom podmiotów trzecich.</p>"],
+["2. Kategorie i cele","<p><strong>Niezbędne:</strong> zapamiętanie wyboru zgód i dostępu do strony (localStorage/sessionStorage w przeglądarce). <strong>Zewnętrzny widget partnera:</strong> skrypt eBrokerPartner może używać własnych cookies lub podobnych technologii. Ich lista i okres działania: "+V+" Inne kategorie (np. analityka): "+P+"</p>"],
+["3. Podmioty zewnętrzne","<p>eBrokerPartner (domena ebrokerpartner.pl) – po wyrażeniu zgody. Inne podmioty: "+P+"</p>"],
+["4. Zarządzanie zgodami","<p>Opcjonalne technologie są uruchamiane dopiero po zgodzie; żadna nie jest zaznaczona domyślnie. Wybór możesz zmienić w każdej chwili przez link „Ustawienia cookies” w stopce. <a href='#' class='oc'>Otwórz ustawienia teraz</a>.</p>"],
+["5. Zmiana lub wycofanie zgody","<p>Zgodę wycofasz w ustawieniach cookies, a cookies już zapisane usuniesz w ustawieniach przeglądarki.</p>"]]}};
+Object.keys(D).forEach(function(k){var d=D[k],toc="<ol>"+d.s.map(function(s,i){return '<li><a href="#" data-g="'+k+i+'">'+s[0]+'</a></li>'}).join("")+"</ol>";
+$("d-"+k).innerHTML='<h1>'+d.t+'</h1><p class="sub">Ostatnia aktualizacja: <span class="ph">[DO UZUPEŁNIENIA PRZEZ ADMINISTRATORA]</span> · Wersja projektu 0.1</p><div class="warn">Projekt dokumentu do sprawdzenia i uzupełnienia przed publikacją; nie został zweryfikowany prawnie.</div><nav class="toc" aria-label="Spis treści"><strong>Spis treści</strong>'+toc+'</nav>'+d.s.map(function(s,i){return '<h2 id="'+k+i+'">'+s[0]+'</h2>'+s[1]}).join("")});
+document.addEventListener("click",function(e){var g=e.target.closest("[data-g]");if(g){e.preventDefault();$(g.getAttribute("data-g")).scrollIntoView()}
+if(e.target.closest(".oc")){e.preventDefault();openSet()}});
+/* Routing */
+function route(){var n=(location.hash||"#home").slice(1),leg=["regulamin","prywatnosc","cookies"].indexOf(n)>-1;
+document.querySelectorAll(".pg").forEach(function(p){p.classList.remove("on")});$("p-"+(leg?n:"home")).classList.add("on");
+$("mn").classList.remove("on");$("bg").setAttribute("aria-expanded","false");
+if(leg||n==="home"||!$(n))window.scrollTo(0,0);else $(n).scrollIntoView();document.title="FINELLO"+(leg?" – "+D[n].t:" – oferty, poradniki i zestawienia")}
+window.addEventListener("hashchange",route);route();
+$("bg").onclick=function(){var o=$("mn").classList.toggle("on");this.setAttribute("aria-expanded",o)};
+/* Cookies i widget */
+var WIDGET="<div><div id=\"content_90324\"></div><script type=\"text/javascript\" id=\"script_108195\">var tabw = new Array();tabw['content_id'] = 'content_90324';tabw['vcpt'] = 3;tabw['vcpst'] = '4_2';tabw['domain'] = 'przemekszczepanski.ebrokerpartner.pl';(function() {var ebw = document.createElement('script'); ebw.type = 'text/javascript'; ebw.async = true;ebw.src = '//przemekszczepanski.ebrokerpartner.pl/js/arcade/widget.js',elemw = document.getElementById('script_108195');parentDiv = elemw.parentNode;parentDiv.insertBefore(ebw, elemw);ebw.onload = function(){eWidget.init(tabw);};})();<\/script></div>";
+var loaded=false;
+function loadW(){if(loaded)return;loaded=true;$("wph").hidden=true;var m=$("wmount");m.style.overflowX="auto";var t=document.createElement("div");t.innerHTML=WIDGET.replace(/<script[\s\S]*<\/script>/,"");var box=t.firstChild;m.appendChild(box);
+var js=WIDGET.match(/<script[^>]*>([\s\S]*)<\/script>/)[1],s=document.createElement("script");s.type="text/javascript";s.id=WIDGET.match(/script_\d+/)[0];s.text=js;box.appendChild(s);
+setTimeout(function(){if(typeof eWidget==="undefined")$("wfail").hidden=false},9000)}
+function unloadW(){}
+function save(w){sg("fn_cw",w?"1":"0");$("ck").style.display="none";$("cm").classList.remove("on");if(w)loadW()}
+function banner(){if(sg("fn_cw")===null&&$("gate").style.display==="none")$("ck").style.display="block"}
+function openSet(){$("cw").checked=sg("fn_cw")==="1";$("cm").classList.add("on")}
+$("ca").onclick=function(){save(true)};$("cr").onclick=function(){save(false)};$("cs").onclick=openSet;
+$("cv").onclick=function(){var was=sg("fn_cw")==="1",now=$("cw").checked;save(now);if(was&&!now)location.reload()};
+$("cx").onclick=function(){$("cm").classList.remove("on")};$("fck").onclick=function(e){e.preventDefault();openSet()};
+$("wallow").onclick=function(){save(true)};
+if(sg("fn_cw")==="1")loadW();
+if($("gate").style.display==="none")banner();
+</script>
+</body>
+</html>
