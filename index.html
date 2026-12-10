@@ -6,6 +6,7 @@
 <meta name="claude:search" content="FINELLO to polski portal w stylu bloga i katalogu ofert: poradniki konsumenckie o kontach, ofertach bankowych i programach partnerskich oraz widget z ofertami partnera. Zawiera regulamin, politykę prywatności, politykę cookies i baner zgód. Jasny, kolorowy design w granacie, turkusie i pomarańczu; dostęp chroniony hasłem.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232f8bff'/%3E%3Cstop offset='1' stop-color='%2313b5b1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='48' height='48' rx='14' fill='url(%23g)'/%3E%3Cpath d='M16 35V13h17v5H22v4h9v5h-9v8z' fill='%23fff'/%3E%3Ccircle cx='35' cy='33' r='4' fill='%23ff8a3d'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
 <style>
 :root{--bg:#f7fafd;--card:#fff;--ink:#12285a;--mut:#51648a;--blue:#2f8bff;--teal:#13b5b1;--org:#ff8a3d;--grn:#7ccf8e;--line:#e1e9f5;--sh:0 6px 24px rgba(18,40,90,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -47,7 +48,7 @@ footer .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}footer h4{
 .ph{background:#fff2c9;color:#6a4a00;padding:0 5px;border-radius:5px;font-weight:600}
 .warn{background:#fff2c9;color:#6a4a00;border-radius:12px;padding:12px 16px;font-size:14px}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
-#ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:50;max-width:760px;margin:auto;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 40px rgba(18,40,90,.25);border-radius:22px;padding:20px;display:none}
+#ck{position:fixed;inset:0;z-index:90;background:var(--bg);display:none;place-items:center;padding:20px}#ck>div{max-width:560px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);border-radius:22px;padding:28px;text-align:center}
 #ck .r{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}#ck .btn{padding:10px 18px;box-shadow:none}
 .mo{position:fixed;inset:0;background:rgba(10,20,45,.6);z-index:60;display:none;place-items:center;padding:16px}.mo.on{display:grid}
 .mo .card{max-width:520px;width:100%;max-height:90vh;overflow:auto}
@@ -85,7 +86,7 @@ label.o{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
 
 <section id="oferty"><div class="w"><h2>Sprawdź dostępne oferty</h2><p class="sub">Zobacz aktualne propozycje i zapoznaj się z ich warunkami.</p>
 <div class="aff" role="note"><strong>Informacja o linkach partnerskich.</strong> Niektóre linki znajdujące się na stronie mają charakter afiliacyjny. Oznacza to, że możemy otrzymać wynagrodzenie, jeśli skorzystasz z oferty za pośrednictwem takiego linku. Nie wiąże się to z dodatkową opłatą po Twojej stronie. Szczegółowe warunki produktów i usług znajdziesz na stronach ich dostawców.</div>
-<div class="off" id="wbox"><div id="wph"><p><strong>Widget z ofertami partnera jest ładowany po wyrażeniu zgody.</strong> Pochodzi z zewnętrznej domeny (eBrokerPartner), a Twoja przeglądarka połączy się bezpośrednio z serwerem dostawcy. Szczegóły: <a href="#prywatnosc">Polityka prywatności</a>.</p><button class="btn" id="wallow" type="button">ZEZWÓL I POKAŻ OFERTY</button></div><div id="wmount"></div><p id="wfail" hidden>Oferty są chwilowo niedostępne. Spróbuj ponownie za jakiś czas.</p></div></div></section>
+<div class="off" id="wbox"><div id="wph" hidden></div><div id="wmount"></div><p id="wfail" hidden>Oferty są chwilowo niedostępne. Spróbuj ponownie za jakiś czas.</p></div></div></section>
 
 <section id="poradniki"><div class="w"><h2>Wiedza, która pomaga wybierać</h2><p class="sub">Poradniki o wyborze i porównywaniu ofert.</p><div class="grid" id="arts"></div></div></section>
 
@@ -109,8 +110,7 @@ label.o{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
 <div><h4>Kontakt i właściciel</h4><p><span class="ph">[DO UZUPEŁNIENIA PRZEZ ADMINISTRATORA]</span><br>Dane właściciela, adres i e-mail.</p></div></div>
 <p style="font-size:13px;margin-top:20px"><strong>Linki afiliacyjne:</strong> Niektóre linki znajdujące się na stronie mają charakter afiliacyjny. Oznacza to, że możemy otrzymać wynagrodzenie, jeśli skorzystasz z oferty za pośrednictwem takiego linku. Nie wiąże się to z dodatkową opłatą po Twojej stronie. Szczegółowe warunki produktów i usług znajdziesz na stronach ich dostawców.</p></div></footer>
 
-<div id="ck" role="dialog" aria-label="Zgoda na cookies"><strong>Szanujemy Twoją prywatność</strong><p style="margin:6px 0 0;font-size:14px">Używamy technologii niezbędnych do działania serwisu. Opcjonalne (zewnętrzny widget ofert) uruchomimy tylko za Twoją zgodą. Szczegóły w <a href="#cookies">Polityce cookies</a>.</p>
-<div class="r"><button class="btn" id="ca" type="button">Akceptuję wszystkie</button><button class="btn s" id="cr" type="button">Odrzucam opcjonalne</button><button class="btn s" id="cs" type="button">Ustawienia</button></div></div>
+<div id="ck" role="dialog" aria-modal="true" aria-label="Zgoda na cookies"><div><svg width="52" height="52" aria-hidden="true"><use href="#lg"/></svg><h2>Zanim wejdziesz</h2><p>Aby korzystać z serwisu FINELLO, zaakceptuj pliki cookies i podobne technologie, w tym zewnętrzny widget z ofertami partnera (eBrokerPartner), który łączy Twoją przeglądarkę bezpośrednio z serwerem dostawcy. Szczegóły znajdziesz w Polityce prywatności i Polityce cookies (link w stopce po wejściu na stronę). Zgodę możesz później zmienić w stopce.</p><button class="btn" id="ca" type="button">AKCEPTUJĘ I WCHODZĘ</button></div></div>
 <div class="mo" id="cm"><div class="card" role="dialog" aria-label="Ustawienia cookies"><h3>Ustawienia cookies</h3>
 <label class="o"><input type="checkbox" checked disabled><span><strong>Niezbędne</strong><br>Zapamiętanie Twojego wyboru zgód i dostępu do strony. Zawsze aktywne.</span></label>
 <label class="o"><input type="checkbox" id="cw"><span><strong>Widget partnera (eBrokerPartner)</strong><br>Zewnętrzny skrypt z ofertami; może korzystać z własnych cookies i technologii dostawcy. <span class="ph">[WYMAGA WERYFIKACJI TECHNICZNEJ]</span></span></label>
@@ -182,19 +182,19 @@ if(leg||n==="home"||!$(n))window.scrollTo(0,0);else $(n).scrollIntoView();docume
 window.addEventListener("hashchange",route);route();
 $("bg").onclick=function(){var o=$("mn").classList.toggle("on");this.setAttribute("aria-expanded",o)};
 /* Cookies i widget */
-var WIDGET="<div><div id=\"content_90324\"></div><script type=\"text/javascript\" id=\"script_108195\">var tabw = new Array();tabw['content_id'] = 'content_90324';tabw['vcpt'] = 3;tabw['vcpst'] = '4_2';tabw['domain'] = 'przemekszczepanski.ebrokerpartner.pl';(function() {var ebw = document.createElement('script'); ebw.type = 'text/javascript'; ebw.async = true;ebw.src = '//przemekszczepanski.ebrokerpartner.pl/js/arcade/widget.js',elemw = document.getElementById('script_108195');parentDiv = elemw.parentNode;parentDiv.insertBefore(ebw, elemw);ebw.onload = function(){eWidget.init(tabw);};})();<\/script></div>";
+var WIDGET="<div><div id=\"content_66951\"></div><script type=\"text/javascript\" id=\"script_108447\">var tabw = new Array();tabw['content_id'] = 'content_66951';tabw['vcpt'] = 3;tabw['vcpst'] = '4_2';tabw['domain'] = 'przemekszczepanski.ebrokerpartner.pl';(function() {var ebw = document.createElement('script'); ebw.type = 'text/javascript'; ebw.async = true;ebw.src = '//przemekszczepanski.ebrokerpartner.pl/js/arcade/widget.js',elemw = document.getElementById('script_108447');parentDiv = elemw.parentNode;parentDiv.insertBefore(ebw, elemw);ebw.onload = function(){eWidget.init(tabw);};})();<\/script></div>";
 var loaded=false;
 function loadW(){if(loaded)return;loaded=true;$("wph").hidden=true;var m=$("wmount");m.style.overflowX="auto";var t=document.createElement("div");t.innerHTML=WIDGET.replace(/<script[\s\S]*<\/script>/,"");var box=t.firstChild;m.appendChild(box);
 var js=WIDGET.match(/<script[^>]*>([\s\S]*)<\/script>/)[1],s=document.createElement("script");s.type="text/javascript";s.id=WIDGET.match(/script_\d+/)[0];s.text=js;box.appendChild(s);
 setTimeout(function(){if(typeof eWidget==="undefined")$("wfail").hidden=false},9000)}
 function unloadW(){}
 function save(w){sg("fn_cw",w?"1":"0");$("ck").style.display="none";$("cm").classList.remove("on");if(w)loadW()}
-function banner(){if(sg("fn_cw")===null&&$("gate").style.display==="none")$("ck").style.display="block"}
+function banner(){if(sg("fn_cw")!=="1"&&$("gate").style.display==="none")$("ck").style.display="grid"}
 function openSet(){$("cw").checked=sg("fn_cw")==="1";$("cm").classList.add("on")}
-$("ca").onclick=function(){save(true)};$("cr").onclick=function(){save(false)};$("cs").onclick=openSet;
+$("ca").onclick=function(){save(true)};
 $("cv").onclick=function(){var was=sg("fn_cw")==="1",now=$("cw").checked;save(now);if(was&&!now)location.reload()};
 $("cx").onclick=function(){$("cm").classList.remove("on")};$("fck").onclick=function(e){e.preventDefault();openSet()};
-$("wallow").onclick=function(){save(true)};
+
 if(sg("fn_cw")==="1")loadW();
 if($("gate").style.display==="none")banner();
 </script>
